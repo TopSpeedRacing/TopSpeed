@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TopSpeed | Racing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- MAIN MENU -->
+    <section id="mainMenu">
+        <div class="menu-content">
+    <button id="startButton">START RACE</button>
+</div>
+    </section>
+
+    <!-- RACING GAME -->
+    <section id="gameScreen">
+
+        <header>
+            <h1>🏁 TOP SPEED</h1>
+            <p>THE ULTIMATE RACING GAME</p>
+        </header>
+
+        <main>
+            <div class="game-info">
+                <div>
+                    <span>SPEED</span>
+                    <h2 id="speed">0 km/h</h2>
+                </div>
+
+                <div>
+                    <span>TIME</span>
+                    <h2 id="timer">00:00</h2>
+                </div>
+
+                <div>
+                    <span>LAP</span>
+                    <h2 id="lap">1 / 3</h2>
+                </div>
+            </div>
+
+            <canvas id="gameCanvas" width="1200" height="800"></canvas>
+
+            <p>Use WASD or arrow keys to drive!</p>
+        </main>
+
+    </section>
+
+    <script src="game.js"></script>
+</body>
+</html>

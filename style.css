@@ -1,0 +1,171 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    background: #0b0e13;
+    color: #f2f4f7;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 38px;
+    font-weight: 900;
+    letter-spacing: 5px;
+}
+
+header p {
+    color: #8793a3;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-top: 8px;
+}
+
+main {
+    max-width: 1250px;
+    margin: auto;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    background: linear-gradient(135deg, #1b2430, #111820);
+    border: 1px solid #303c4a;
+    border-radius: 10px;
+    padding: 20px 35px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+}
+
+.game-info div {
+    flex: 1;
+    border-right: 1px solid #35404c;
+}
+
+.game-info div:last-child {
+    border-right: none;
+}
+
+.game-info span {
+    color: #91a0b2;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.game-info h2 {
+    margin: 8px 0 0;
+    color: #f2f4f7;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+#speed {
+    color: #42a5ff;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background-color: #263238;
+    border: 2px solid #344252;
+    border-radius: 8px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+}
+
+main > p {
+    color: #7f8b9b;
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-top: 18px;
+}
+
+/* MAIN MENU */
+
+#mainMenu {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    text-align: left;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5, 8, 14, 0.2),
+            rgba(5, 8, 14, 0.05)
+        ),
+        url("menu-background.png") center center / cover no-repeat;
+}
+
+.menu-content {
+    width: 100%;
+}
+
+/* START BUTTON */
+
+#startButton {
+    position: absolute;
+    left: 3%;
+    top: 35%;
+
+    width: 40%;
+    height: 12.5%;
+
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: transparent;
+
+    cursor: pointer;
+    animation: buttonFade 2s ease-out;
+}
+
+
+
+/* BUTTON FADE-IN */
+
+@keyframes buttonFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* MENU ENTRANCE */
+
+@keyframes menuEnter {
+    from {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* GAME SCREEN */
+
+#gameScreen {
+    display: none;
+}
