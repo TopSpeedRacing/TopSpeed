@@ -177,20 +177,6 @@ main > p {
 
 
 #fullscreenBtn {
-    position: absolute;
-    left: 3%;
-    top: 50%;
-    padding: 12px 24px;
-    background: #42a5ff;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    z-index: 20;
-}
-
-
-#fullscreenBtn {
     display: block;
     margin-left: auto;
     margin-bottom: 12px;
